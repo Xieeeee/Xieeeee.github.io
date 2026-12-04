@@ -2,14 +2,14 @@
 layout: page
 title: Human brain multimodal atlas
 subtitle: A multimodal histone modification and transcriptome atlas for adult human brain
-description: "Single-Cell Atlas of Transcription and Chromatin States Reveals Regulatory Programs in the Human Brain"
+description: "Single-cell multimodal atlas reveals regulatory programs in the human brain"
 img: assets/img/MiniAtlas_logo.png
 importance: 3
 category: application
 related_publications: false
 keywords: [single-cell multiome, neuroscience, chromatin states, developmental memory]
-paper_url: https://www.biorxiv.org/content/10.64898/2026.02.02.703166v1
-paper_name: bioRxiv
+paper_url: https://doi.org/10.1016/j.cell.2026.08.012
+paper_name: Cell
 year: 2026
 summary: Jointly profiles transcriptomes with active and repressive histone marks in over 750,000 nuclei across 18 human brain regions and tells how developmental information is stored in repressive chromatin.
 ---
@@ -24,7 +24,7 @@ Here, we present a multimodal single-cell atlas jointly profiling gene expressio
 4. Neuron-specific long-range repressive interactions: We identify a class of chromatin interactions spanning exceptionally long distance (>5 Mb) that are specific to post-mitotic neurons and mediated by Polycomb-associated repression. These interactions engaged early developmental genes and may contribute to the long-term stabilization of neuronal identity.
 5. Evolutionary asymmetry in regulatory grammar: Cross-species integration with mouse dataset reveals strong conservation of active transcription factor motif grammar, whereas the repressive grammar is highly divergent, suggesting that evolutionary change in the human brain may preferentially act through silencing mechanisms.
 
-For more details, please refer to our [manuscript](https://www.biorxiv.org/content/10.64898/2026.02.02.703166v1).
+For more details, please refer to our [paper](https://doi.org/10.1016/j.cell.2026.08.012).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
